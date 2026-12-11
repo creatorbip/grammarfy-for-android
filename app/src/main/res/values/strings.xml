@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Grammarfy</string>
+    <string name="accessibility_desc">Grammarfy needs Accessibility permission to show the floating green icon beside text fields and replace corrected text automatically.</string>
+</resources>
